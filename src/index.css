@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* 60-30-10 Tech Palette */
+  --color-primary: #0B1120;
+  --color-secondary: #172554;
+  --color-accent: #3B82F6;
+  --color-highlight: #22D3EE;
+  --color-bg-neutral: #FFFFFF;
+  --color-bg-section: #F1F5F9;
+  --color-ink-body: #1E293B;
+  --color-ink-muted: #475569;
+  --color-border-light: #E2E8F0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-bg-neutral);
+    color: var(--color-ink-body);
+    color-scheme: light;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Dark navy grid & dot textures (for 30% Primary #0B1120 / #172554 bands) */
+.bg-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(34, 211, 238, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(34, 211, 238, 0.055) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Subtle architectural grid & dots for 60% Neutral #FFFFFF / #F1F5F9 bands */
+.bg-light-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-light-dots {
+  background-image: radial-gradient(rgba(15, 23, 42, 0.085) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.bg-tech-dots {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.16) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Dark Navy Panels (#0B1120 / #172554) */
+.navy-panel {
+  background: linear-gradient(155deg, #0F1A33 0%, #0B1120 100%);
+  border: 1px solid rgba(59, 130, 246, 0.18);
+}
+
+.navy-band {
+  background: linear-gradient(135deg, #0B1120 0%, #101A38 55%, #172554 100%);
+}
+
+/* Crisp Light Neutral Panels (#FFFFFF on #F1F5F9 or vice versa) */
+.surface-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 1px 2px rgba(11, 17, 32, 0.04), 0 8px 24px -16px rgba(11, 17, 32, 0.08);
+}
+
+.surface-card-muted {
+  background-color: #F1F5F9;
+  border: 1px solid #E2E8F0;
+}
+
+.surface-card-elevated {
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  box-shadow: 0 20px 50px -24px rgba(11, 17, 32, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

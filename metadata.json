@@ -1,0 +1,8 @@
+{
+  "name": "NEXAARTH — Technology, Software & Digital Solutions",
+  "description": "NEXAARTH is a modern technology company turning real-world ideas and operational challenges into simple, reliable software, digital systems, and future-ready products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
